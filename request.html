@@ -75,13 +75,7 @@
             <div class="row">
               <div class="col-md-6 mb-3">
                 <label for="equipmentType" class="form-label">Tipo de equipo</label>
-                <select class="form-select" id="equipmentType">
-                  <option selected>Seleccione una opción</option>
-                  <option>Aire acondicionado split</option>
-                  <option>Aire acondicionado portátil</option>
-                  <option>Equipo central</option>
-                  <option>Multisplit</option>
-                </select>
+                <input type="text" class="form-control" id="equipmentType" placeholder="Ejemplo: Split 3000 frigorías">
               </div>
 
               <div class="col-md-6 mb-3">
@@ -93,11 +87,6 @@
             <div class="mb-3">
               <label for="problemDescription" class="form-label">Descripción del problema</label>
               <textarea class="form-control" id="problemDescription" rows="4" placeholder="Describa brevemente la situación"></textarea>
-            </div>
-
-            <div class="mb-3 form-check">
-              <input type="checkbox" class="form-check-input" id="notWorking">
-              <label class="form-check-label" for="notWorking">El equipo no funciona actualmente</label>
             </div>
 
             <button type="submit" class="btn btn-primary">Solicitar visita</button>
